@@ -1,0 +1,52 @@
+class DeviceBrands {
+  static const Map<String, List<String>> brands = {
+    'TV': [
+      'Samsung',
+      'LG',
+      'Sony',
+      'Panasonic',
+      'TCL',
+      'Hisense',
+      'Vizio',
+      'Sharp',
+      'Toshiba',
+      'Philips',
+    ],
+    'AC': [
+      'Gree',
+      'Haier',
+      'Daikin',
+      'Mitsubishi',
+      'Panasonic',
+      'LG',
+      'Samsung',
+      'Carrier',
+      'Trane',
+      'Lennox',
+    ],
+    'FAN': [
+      'Dyson',
+      'Honeywell',
+      'Lasko',
+      'Vornado',
+      'Hunter',
+      'Hampton Bay',
+    ],
+    'SET_TOP_BOX': [
+      'Roku',
+      'Apple TV',
+      'Amazon Fire TV',
+      'Chromecast',
+      'TiVo',
+      'Cable Box',
+    ],
+    'PROJECTOR': [
+      'Epson',
+      'BenQ',
+      'Optoma',
+      'ViewSonic',
+      'Sony',
+      'JVC',
+    ],
+  };
+}
